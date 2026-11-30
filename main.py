@@ -14,7 +14,7 @@ DOUGH: 1000g high-protein flour, 12g instant yeast, 100g sugar, 18g salt, 3 eggs
 
 GLAZES: (A) Vanilla: 200g icing sugar, 45g milk, 5g vanilla. (B) Chocolate: 150g dark chocolate, 60g cream, 20g butter, melted. Dip the tops while warm so the glaze sets glossy.
 
-TIPS: 1. Keep oil at 175°C - cooler oil soaks in and turns greasy. 2. Proof until a gentle poke springs back slowly; under-proofed donuts stay dense. 3. Glaze while warm and store airtight; a slice of bread in the box keeps them soft overnight.
+TIPS: 1. Hold the oil at 175°C - cooler oil soaks in and turns the crumb greasy. 2. Proof until a gentle poke springs back in 2-3 seconds; under-proofed donuts stay dense. 3. Glaze while warm and store airtight; a bread slice in the box keeps them soft till morning.
 """
 
 def main():
